@@ -8,8 +8,8 @@ import { DiRedis } from 'react-icons/di'
 import { FaDatabase } from 'react-icons/fa'
 import { MdForum } from 'react-icons/md'
 import { RiNextjsFill } from 'react-icons/ri'
-import { SiFastapi, SiGooglegemini, SiJavascript, SiPhp, SiPython, SiSpotify, SiSwift, SiVapor } from 'react-icons/si'
-import { TbBrandSupabase } from 'react-icons/tb'
+import { SiElectron, SiFastapi, SiGooglegemini, SiJavascript, SiPhp, SiPython, SiSpotify, SiSwift, SiVapor } from 'react-icons/si'
+import { TbBrandReactNative, TbBrandSupabase } from 'react-icons/tb'
 import type { IconType } from 'react-icons'
 
 import LogoIconContainer from '@/app/components/ui/logo-icon-container'
@@ -83,26 +83,28 @@ const projectsData: readonly Project[] = [
 	{
 		title: 'DevBoard',
 		description: 'A developer workspace for managing software projects and workflows, with MCP integration that connects project context directly to AI coding agents.',
-		stack: ['SwiftUI','Next.js', 'Python', 'FastAPI', 'Supabase'],
-		platform: ['MacOS', 'iOS', 'Web'],
+		stack: ['Electron', 'React Native', 'Next.js', 'Python', 'FastAPI', 'Supabase'],
+		platform: ['Desktop', 'iOS', 'Web'],
 		imageUrl: DevBoard,
 		usesThemedLogoContainer: true,
 	},
 ]
 
 const stackIcons: Partial<Record<string, IconType>> = {
-	'Gemini API': SiGooglegemini,
+	'Electron': SiElectron,
 	'FastAPI': SiFastapi,
+	'Gemini API': SiGooglegemini,
 	'JavaScript': SiJavascript,
 	'MySQL': FaDatabase,
 	'Next.js': RiNextjsFill,
 	'PHP': SiPhp,
 	'Python': SiPython,
+	'React Native': TbBrandReactNative,
+	'Redis': DiRedis,
 	'SpotifyAPI': SiSpotify,
+	'Supabase': TbBrandSupabase,
 	'SwiftUI': SiSwift,
 	'Vapor': SiVapor,
-	'Redis': DiRedis,
-	'Supabase': TbBrandSupabase,
 }
 
 const displayedProjects = projectsData.slice().reverse()
