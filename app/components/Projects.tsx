@@ -6,9 +6,10 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { ChevronsDownUp, ChevronsUpDown } from 'lucide'
 import { DiRedis } from 'react-icons/di'
 import { FaDatabase } from 'react-icons/fa'
+import { IoLogoElectron } from 'react-icons/io5'
 import { MdForum } from 'react-icons/md'
 import { RiNextjsFill } from 'react-icons/ri'
-import { SiElectron, SiFastapi, SiGooglegemini, SiJavascript, SiPhp, SiPython, SiSpotify, SiSwift, SiVapor } from 'react-icons/si'
+import { SiFastapi, SiGooglegemini, SiJavascript, SiPhp, SiPython, SiSpotify, SiSwift, SiVapor } from 'react-icons/si'
 import { TbBrandReactNative, TbBrandSupabase } from 'react-icons/tb'
 import type { IconType } from 'react-icons'
 
@@ -75,23 +76,23 @@ const projectsData: readonly Project[] = [
 	{
 		title: 'InfiniteRadar',
 		description: 'A real-time map visualizing live Infinite Flight aircraft activity and detailed flight data.',
-		stack: ['SwiftUI', 'Next.js', 'Python', 'FastAPI','Redis'],
-		platform: ['iOS', 'Web'],
+		stack: ['React Native', 'Next.js', 'Python', 'FastAPI', 'Redis'],
+		platform: ['iOS', 'iPadOS', 'Web'],
 		imageUrl: InfiniteRadar,
 		logoBackgroundColor: '#FFD400',
 	},
 	{
 		title: 'DevBoard',
 		description: 'A developer workspace for managing software projects and workflows, with MCP integration that connects project context directly to AI coding agents.',
-		stack: ['Electron', 'React Native', 'Next.js', 'Python', 'FastAPI', 'Supabase'],
-		platform: ['Desktop', 'iOS', 'Web'],
+		stack: ['Electron', 'Next.js', 'React Native', 'Python', 'FastAPI', 'Supabase'],
+		platform: ['Desktop', 'Mobile'],
 		imageUrl: DevBoard,
 		usesThemedLogoContainer: true,
 	},
 ]
 
 const stackIcons: Partial<Record<string, IconType>> = {
-	'Electron': SiElectron,
+	'Electron': IoLogoElectron,
 	'FastAPI': SiFastapi,
 	'Gemini API': SiGooglegemini,
 	'JavaScript': SiJavascript,
