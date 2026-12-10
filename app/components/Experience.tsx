@@ -2,17 +2,17 @@
 
 import Image from "next/image";
 import QuestLogo from "@/public/general-logos/quest-logo.png";
-import EmeraLogo from "@/public/general-logos/idea-logo.png";
+import DalLogo from "@/public/general-logos/dal-logo-yellow.png";
 import CStudioLogo from "@/public/general-logos/charles-studio.png";
 import PSCLogo from "@/public/general-logos/gov-canada.png";
 
 const experience = [
   {
-    imgUrl: EmeraLogo,
-    imgAlt: "Emera Idea Hub Logo",
+    imgUrl: DalLogo,
+    imgAlt: "Dalhousie University Logo",
     link: 'https://dalideahub.ca/',
     title: "Junior Student Developer",
-    company: "Dalhousie Emera ideaHUB",
+    company: "Dalhousie University",
     date: "Jan 2024 - Apr 2024",
   },
   {
