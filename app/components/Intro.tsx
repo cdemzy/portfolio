@@ -24,7 +24,7 @@ export default function Intro() {
 			>
 				<span className='group relative inline-flex'>
 					<a
-						href='https://github.com/cdemzy'
+						href='https://github.com/demzc'
 						target='_blank'
 						rel='noopener noreferrer'
 						aria-label='Visit Charles Dela Cruz on GitHub'
