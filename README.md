@@ -4,7 +4,7 @@
 
 Welcome to my portfolio website — a simple, refreshed space to share my projects and experience.
 
-#### Version: 2.0.3
+#### Version: 2.0.4
 
 ## Stack/Features
 - [Next.js v16.3.6](https://nextjs.org)
